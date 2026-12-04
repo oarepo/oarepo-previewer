@@ -216,6 +216,12 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# IDEs
+.idea/
+
 # oarepo library runner (downloaded helper)
 .runner.sh
 .env-services
+
+ty.toml
+.ruff.toml

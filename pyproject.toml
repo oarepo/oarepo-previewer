@@ -3,9 +3,10 @@ name = "oarepo-previewer"
 version = "2.0.0a1"
 description = "OARepo contrib previewers for invenio-previewer (custom file extensions)."
 readme = "README.md"
-requires-python = ">=3.12,<3.15"
+requires-python = ">=3.14,<3.15"
 dependencies = [
-    "invenio-previewer>=5.0.0,<6.0.0",
+    "oarepo>=15.0.0b10.dev0,<16",
+    "invenio-previewer>=7.0.0,<8.0.0",
 ]
 
 [project.urls]
@@ -16,11 +17,8 @@ dev = [
     "ruff",
 ]
 tests = [
-    "pytest>=7.1.2",
-    "pytest_oarepo>=6.0.0",
-]
-oarepo14 = [
-    "oarepo[rdm,tests]>=14.0.0,<15.0.0",
+    "oarepo[tests]>=15.0.0b10.dev0,<16",
+    "pytest-oarepo>=8.0.0a1,<9.0.0",
 ]
 
 [project.entry-points."invenio_base.apps"]

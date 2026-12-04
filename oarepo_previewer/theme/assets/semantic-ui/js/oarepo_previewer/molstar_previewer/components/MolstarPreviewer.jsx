@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2026 CESNET z.s.p.o.
+// SPDX-License-Identifier: MIT
+
 import React, { useEffect, useRef, useState } from "react";
 import PropTypes from "prop-types";
 import sanitizeHtml from "sanitize-html";
