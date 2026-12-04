@@ -1,11 +1,6 @@
-#
-# Copyright (c) 2026 CESNET z.s.p.o.
-#
-# This file is a part of oarepo-previewer (see https://github.com/oarepo/oarepo-previewer).
-#
-# oarepo-previewer is free software; you can redistribute it and/or modify it
-# under the terms of the MIT License; see LICENSE file for more details.
-#
+# SPDX-FileCopyrightText: 2026 CESNET z.s.p.o
+# SPDX-License-Identifier: MIT
+
 """JS/CSS bundles for oarepo-previewer.
 
 You include one of the bundles in a page like the example below (using
