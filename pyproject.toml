@@ -1,6 +1,6 @@
 [project]
 name = "oarepo-previewer"
-version = "2.0.0a1"
+version = "2.0.0"
 description = "OARepo contrib previewers for invenio-previewer (custom file extensions)."
 readme = "README.md"
 requires-python = ">=3.14,<3.15"
